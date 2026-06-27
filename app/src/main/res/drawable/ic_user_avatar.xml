@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    
+    <!-- Beautiful Purple Theme Circle Background -->
+    <path
+        android:fillColor="#F3E5F5"
+        android:pathData="M48,48m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0" />
+        
+    <!-- Torso -->
+    <path
+        android:fillColor="#AB47BC"
+        android:pathData="M24,76c0,-12.1 9.9,-20 24,-20s24,7.9 24,20v2H24v-2z" />
+        
+    <!-- Head -->
+    <path
+        android:fillColor="#AB47BC"
+        android:pathData="M48,34m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+</vector>
